@@ -3,8 +3,8 @@
 手機用的個人記帳 App（單一 HTML 檔）。
 
 - 網址：https://algerlo-ai.github.io/money/
-- 程式碼：[`index.html`](index.html)。以後的修改都改這個檔案，不再改 Claude 上的舊成品。
-- 舊成品：https://claude.ai/artifact/A1g65UzndwPA4iFGTtp2H4（只有本人能開；存進來時的版本 `1797872794-6e1b`，2026-12-21）
+- 程式碼：[`index.html`](index.html)。以後的修改都改這個檔案。
+- 來源：2026-12-21 從 Claude 上的成品存進來，舊成品已刪除。
 - 版本標示：日日帳 第一版
 
 ## 功能
